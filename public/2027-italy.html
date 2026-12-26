@@ -149,7 +149,7 @@
           </button>
           <button id="heroMapBtn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur border border-white/25 text-white text-sm font-semibold transition">
             <i data-lucide="map-pin" class="w-4 h-4"></i>
-            <span>開啟 13 站互動地圖</span>
+            <span>開啟 14 站互動地圖</span>
           </button>
         </div>
       </div>
@@ -188,7 +188,7 @@
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
             <h2 class="text-xl font-bold text-ink">12 天自駕路線與多洛米堤健行地圖</h2>
-            <p class="text-xs sm:text-sm text-stone-500 mt-1">包含 9 個主幹線據點（實線）與 4 個多洛米堤健行／纜車支線景點（虛線），點擊右側清單或標記可查看詳情與照片。</p>
+            <p class="text-xs sm:text-sm text-stone-500 mt-1">包含 10 個主幹線據點（實線）與 4 個多洛米堤健行／纜車支線景點（虛線），點擊右側清單或標記可查看詳情與照片。</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
             <button id="toggleSpineBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-terracotta bg-terracotta text-white transition">主幹線路線</button>
@@ -204,7 +204,7 @@
           </div>
           <div class="lg:col-span-4 flex flex-col max-h-[580px] border border-stone-200 rounded-xl bg-stone-50 overflow-hidden">
             <div class="px-4 py-3 bg-white border-b border-stone-200 flex items-center justify-between">
-              <span class="text-sm font-bold text-ink">路線站點總覽（13 站）</span>
+              <span class="text-sm font-bold text-ink">路線站點總覽（14 站）</span>
               <span class="text-xs text-stone-500">點擊定位</span>
             </div>
             <div id="mapStopList" class="divide-y divide-stone-200/80 overflow-y-auto flex-1"></div>
@@ -219,11 +219,11 @@
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div>
             <h2 class="text-xl font-bold text-ink">免 ZTL、好停車住宿候選清單</h2>
-            <p class="text-xs sm:text-sm text-stone-500 mt-1">針對 5 大過夜據點篩選共 20 家自駕友善飯店；點擊「加入候選」即可記錄您與旅伴的首選名單（自動儲存在本機瀏覽器）。</p>
+            <p class="text-xs sm:text-sm text-stone-500 mt-1">針對 6 大過夜據點篩選共 24 家自駕友善飯店；點擊「加入候選」即可記錄您與旅伴的首選名單（自動儲存在本機瀏覽器）。</p>
           </div>
           <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-alpine/10 text-alpine text-xs sm:text-sm font-semibold shrink-0">
             <i data-lucide="bookmark-check" class="w-4 h-4"></i>
-            <span id="hotelSelectionSummary">已挑選 0 / 5 個據點</span>
+            <span id="hotelSelectionSummary">已挑選 0 / 6 個據點</span>
           </div>
         </div>
 
@@ -417,22 +417,25 @@
           code: 'Day 2',
           region: 'coast',
           regionLabel: '亞得里亞海東岸',
-          title: '拿波里取車 → 瓦斯托與特拉博基海岸',
+          title: '拿波里取車 → 瓦斯托懸崖古城與金色海灘',
           route: 'NAP 拿波里 → Vasto 瓦斯托',
           drive: '183.5 km｜約 2 小時 51 分',
           overnight: 'Vasto（瓦斯托）',
           hiking: null,
           pinId: 'vasto',
-          photoFile: 'Trabocco_Vasto2.JPG',
-          photoCaption: '瓦斯托特拉博基海岸（Costa dei Trabocchi）傳統木造海上漁台',
-          summary: '橫越亞平寧山脈抵達阿布魯佐大區的亞得里亞海東岸。瓦斯托以獨特的「特拉博基（Trabocchi）」架高木造漁台聞名，傍晚適合沿著海濱步道散步、欣賞夕陽並品嚐新鮮海鮮，溫和調整時差。',
-          ztlNote: '避開山丘上的 Vasto 舊城 ZTL，直接入住海濱區 Vasto Marina 並選擇附設免費私人停車場的飯店。',
+          photoFile: 'Vista_dall_alto_di_piazza_Rossetti.jpg',
+          photoCaption: '夕陽下的瓦斯托古城核心羅賽蒂廣場（Piazza Rossetti）與中世紀圓塔',
+          summary: '橫越亞平寧山脈抵達被譽為「義大利隱藏寶石」的瓦斯托（Vasto）。這座迷人海濱小鎮由兩大風景構成：高踞懸崖之上的中世紀古城區（Centro Storico）擁有優雅廣場、宮殿與絕美海景陽台步道 Loggia Amblingh；山腳下的 Vasto Marina 則綿延著寬闊的金色沙灘與棕櫚樹海濱步道，北側的 Punta Aderci 自然保護區更藏有清澈海灣與傳統「特拉博基（Trabocchi）」木造漁台。',
+          ztlNote: '避開山丘上的 Vasto 舊城 ZTL，直接入住海濱區 Vasto Marina 並選擇附設免費私人停車場的飯店，再步行或短程接駁上山逛古城。',
           hotels: ['Hotel Rio', 'Europa Hotel', 'Hotel Excelsior'],
           details: [
-            '第一天剛下長途飛機，刻意將車程控制在 3 小時內，不趕行程。',
-            '特拉博基漁台原本是漁民利用長木臂撒網捕魚的傳統結構，如今多改建為極具特色的海景餐廳。'
+            '第一天剛下長途飛機，刻意將車程控制在 3 小時內，不趕行程，溫和調整時差。',
+            '古城區（Centro Storico）必訪：羅賽蒂廣場（Piazza Rossetti）、15 世紀 Castello Caldoresco 城堡、Palazzo d\'Avalos 宮殿與拿坡里花園；傍晚沿著懸崖邊的 Loggia Amblingh 步道俯瞰彎月形海灣，來杯夕陽 Aperitivo。',
+            '海灘與海岸線亮點：Vasto Marina 擁有適合散步的寬闊金色沙灘與海鮮餐廳（多次獲藍旗海灘肯定）；若時間充裕，可順遊北側 Punta Aderci 自然保護區，欣賞原始海岸懸崖、清澈海水與經典特拉博基木造漁台。',
+            '在地美食推薦：晚餐別錯過傳統陶鍋慢燉的「Brodetto alla Vastese」（瓦斯特海鮮燉鍋）。'
           ],
           officialLinks: [
+            { label: '參考影片：Vasto 古城與海灘導覽', url: 'https://www.youtube.com/watch?v=JR7I8LOOeoE' },
             { label: 'Hotel Rio 官方網站', url: 'https://www.hotelriovasto.it/la-struttura/' }
           ]
         },
@@ -619,42 +622,47 @@
         {
           day: 10,
           code: 'Day 10',
-          region: 'flight',
-          regionLabel: '航班與機場',
-          title: '奧爾蒂塞伊直奔米蘭 MXP 機場還車',
-          route: 'Ortisei → 米蘭馬爾彭薩機場 (MXP) 周邊',
-          drive: '348.9–353 km｜約 3 小時 29 分–3 小時 35 分',
-          overnight: 'MXP 機場周邊飯店',
+          region: 'coast',
+          regionLabel: '阿爾卑斯湖區',
+          title: '奧爾蒂塞伊 → 科莫湖畔入住',
+          route: 'Ortisei → Como 科莫（科莫湖）',
+          drive: '325.3 km｜高速約 3.5 小時',
+          overnight: 'Como（科莫湖）',
           hiking: null,
-          pinId: 'mxp',
-          photoFile: 'Ortisei_(BZ)_2.jpg',
-          photoCaption: '告別奧爾蒂塞伊山谷，輕鬆駛往米蘭馬爾彭薩機場還車',
-          summary: '上午悠閒退房後，直接走高速公路前往米蘭馬爾彭薩機場（MXP）周邊辦理還車並入住機場飯店，不進米蘭市區避開都會塞車與 ZTL，從容整理戰利品與行李。',
-          ztlNote: '全程避開米蘭市區 Area C / Area B 進城收費與管制區，直接於 MXP 機場租車中心還車最省心。',
-          hotels: ['MXP 機場周邊飯店（待進一步篩選）'],
+          pinId: 'como',
+          photoFile: 'Como_and_its_lake.jpg',
+          photoCaption: '科莫湖（Lago di Como）與阿爾卑斯山城湖畔風光',
+          summary: '告別多洛米堤後驅車前往北義名勝科莫湖，不住米蘭機場周邊也不進米蘭市區。傍晚入住湖畔免 ZTL 飯店，在夕陽下沿湖散步享用晚餐，為旅程畫下優雅句點。',
+          ztlNote: '科莫古城牆內實施全天 24 小時 ZTL 管制（罰款 €83–€332）；建議直接入住 ZTL 外飯店，或停外圍車庫 Autosilo Valduce / Tavernola 轉乘。',
+          hotels: ['Hilton Lake Como', 'Hotel Villa Flori', 'B&B Hotel Como Camerlata', 'Albergo Terminus'],
           details: [
-            '建議於還車前在機場外圍加油站加滿油並保留收據，預留充足時間辦理還車驗車手續。'
+            '從 Ortisei 走高速公路前往科莫約 3.5 小時，避開米蘭市區 Area C / Area B 管制。',
+            '科莫距離隔天 MXP 機場僅約 44 分鐘車程，兼顧風景與返國便利性。'
           ],
-          officialLinks: []
+          officialLinks: [
+            { label: '科莫 ZTL 與停車指南', url: 'https://tyremap.com/city/como/' },
+            { label: '科莫湖區自駕停車攻略', url: 'https://lakecomoexplorer.com/driving-parking-around-lake-como/' }
+          ]
         },
         {
           day: 11,
           code: 'Day 11',
           region: 'flight',
           regionLabel: '航班與機場',
-          title: '米蘭 MXP 直飛返台',
-          route: 'MXP 米蘭馬爾彭薩 → TPE 台北桃園',
-          drive: '直飛約 14 小時 40 分',
+          title: '科莫湖半日遊 → MXP 還車返台',
+          route: 'Como → MXP 還車 → TPE 台北桃園（22:00 起飛）',
+          drive: '49.4 km（約 44 分鐘）+ 直飛約 14 小時 40 分',
           overnight: '機上過夜',
           hiking: null,
           pinId: 'mxp',
-          photoFile: 'Tre_cime_di_Lavaredo.jpg',
-          photoCaption: '滿載多洛米堤與東岸回憶搭機返台',
-          summary: '搭乘飯店接駁車前往 MXP 航廈辦理退稅與登機，優先選擇長榮航空每日直飛台北班機（參考 BR95 航程約 14h40m），免轉機一覺回到台灣。',
-          ztlNote: '機場退稅建議提前 3.5 小時抵達航廈，預留海關蓋章與排隊時間。',
+          photoFile: 'Como_and_its_lake.jpg',
+          photoCaption: '白天漫遊科莫湖畔，傍晚直達 MXP 機場搭 22:00 班機',
+          summary: '配合晚間 22:00 返台班機，白天可從容在科莫湖畔散步、喝咖啡、搭短程渡輪或纜車；預計 18:30–19:00 前開車約 44 分鐘直達 MXP 機場還車與退稅。',
+          ztlNote: '還車前請在機場外圍加滿油並保留收據；建議保留 3 小時以上辦理還車驗車、退稅與登機。',
           hotels: ['機上過夜'],
           details: [
-            '長榮航空台北－米蘭直飛為回程最舒適省力的選擇，可避開歐洲轉機延誤風險。'
+            'Como 至 MXP 公路距離 49.4 km，順暢車況約 44 分鐘，建議最晚 17:45 前出發以避開尖峰車潮。',
+            '長榮航空台北－米蘭直飛免轉機，可安心休息直返台灣。'
           ],
           officialLinks: [
             { label: 'TPE↔MXP 直飛航班參考', url: 'https://www.flightconnections.com/flights-from-tpe-to-mxp' }
@@ -683,7 +691,7 @@
 
       const MAP_STOPS = [
         { id: 'nap', name: '拿波里機場 (NAP)', day: 'Day 2', type: 'spine', coords: [40.8860, 14.2908], desc: '取車出發點，橫越亞平寧山脈前往東岸。', photoFile: 'Mount_Vesuvius_in_Naples,_Italy,_Napoli1.jpg' },
-        { id: 'vasto', name: '瓦斯托 (Vasto)', day: 'Day 2 宿', type: 'spine', coords: [42.1127, 14.7096], desc: '特拉博基木造漁台海岸，入住 Vasto Marina 避開 ZTL。', photoFile: 'Trabocco_Vasto2.JPG' },
+        { id: 'vasto', name: '瓦斯托 (Vasto)', day: 'Day 2 宿', type: 'spine', coords: [42.1127, 14.7096], desc: '懸崖中世紀古城（Piazza Rossetti、Loggia Amblingh）與 Vasto Marina 金色沙灘，入住海濱區避開 ZTL。', photoFile: 'Vista_dall_alto_di_piazza_Rossetti.jpg' },
         { id: 'pescara', name: '佩斯卡拉 (Pescara)', day: 'Day 3 順遊', type: 'spine', coords: [42.4584, 14.2028], desc: '東岸海港城市中繼休息與海之橋散步。', photoFile: 'Ponte_del_Mare_di_Pescara_2011.jpg' },
         { id: 'sirolo', name: '西羅洛 (Sirolo)', day: 'Day 3 宿', type: 'spine', coords: [43.5247, 13.6179], desc: '科內羅海岸白色石灰岩懸崖與碧綠海灣。', photoFile: 'Riviera_del_Conero,_Sirolo_beach.jpg' },
         { id: 'ravenna', name: '拉溫納 (Ravenna)', day: 'Day 4 宿', type: 'spine', coords: [44.4157, 12.1966], desc: '世界遺產馬賽克教堂群（教區 5 站聯票 €14.50）。', photoFile: 'Mosaic_of_Theodora_-_Basilica_San_Vitale_(Ravenna,_Italy).jpg' },
@@ -694,7 +702,8 @@
         { id: 'ortisei', name: '奧爾蒂塞伊 (Ortisei)', day: 'Day 7–9 宿', type: 'spine', coords: [46.5751, 11.6684], desc: '西多洛米堤核心山城（連住 3 晚）。', photoFile: 'Ortisei_(BZ)_2.jpg' },
         { id: 'colraiser', name: 'Col Raiser → 刀鋒山 (Seceda)', day: 'Day 8 健行', type: 'hike', parent: 'ortisei', coords: [46.5665, 11.7371], desc: '省錢健行方案：纜車 €34 + 停車上限 €8，健行 10 km / 4–4.5h。', photoFile: 'Odles_as_seen_from_Seceda.JPG' },
         { id: 'siusi', name: '休斯高原 (Alpe di Siusi)', day: 'Day 9 健行', type: 'hike', parent: 'ortisei', coords: [46.5414, 11.6448], desc: '從 Ortisei 搭 Mont Sëuc 纜車 (€41)，草原健行 10–15 km。', photoFile: 'Alpe_Di_Siusi_Dolomites_(80446477).jpeg' },
-        { id: 'mxp', name: '米蘭馬爾彭薩機場 (MXP)', day: 'Day 10–11', type: 'spine', coords: [45.6306, 8.7281], desc: '不進米蘭市區，直接機場周邊還車並搭長榮直飛返台。', photoFile: 'Ortisei_(BZ)_2.jpg' }
+        { id: 'como', name: '科莫 (Como／科莫湖)', day: 'Day 10 宿', type: 'spine', coords: [45.8081, 9.0852], desc: '免住機場飯店，享受阿爾卑斯湖畔夕陽與隔天半日遊。', photoFile: 'Como_and_its_lake.jpg' },
+        { id: 'mxp', name: '米蘭馬爾彭薩機場 (MXP)', day: 'Day 11 還車', type: 'spine', coords: [45.6306, 8.7281], desc: '由 Como 開車約 44 分鐘直達還車，搭 22:00 班機返台。', photoFile: 'Como_and_its_lake.jpg' }
       ];
 
       const HOTELS_DATA = [
@@ -721,7 +730,12 @@
         { id: 'ortisei-2', hub: 'Ortisei', hubLabel: '奧爾蒂塞伊 Ortisei (Day 7–9)', name: 'Classic Hotel am Stetteneck', addr: 'Strada Rezia 14', ztl: '鎮中心邊緣', parking: '免費停車', rating: 'Google 4.5 (303) / Expedia 9.8', fit: '4 星、地點與設施兼具', url: 'https://www.expedia.com/Ortisei-Hotels-Hotels-With-Free-Parking.0-0-d6035341-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
         { id: 'ortisei-3', hub: 'Ortisei', hubLabel: '奧爾蒂塞伊 Ortisei (Day 7–9)', name: 'Hotel Garni Snaltnerhof', addr: 'Piazza San Antonio 142', ztl: '鎮中心', parking: '有停車位', rating: 'Google 4.6 (324) / Booking 9.0 (597)', fit: '位置絕佳、高 CP 值', url: 'https://www.booking.com/parking/city/it/ortisei.html' },
         { id: 'ortisei-4', hub: 'Ortisei', hubLabel: '奧爾蒂塞伊 Ortisei (Day 7–9)', name: 'Hotel Ansitz Jakoberhof', addr: 'Streda Sacun 107', ztl: '山坡區', parking: '免費停車', rating: 'Google 4.6 (352) / Expedia 9.2', fit: '4 星、直望刀鋒山群', url: 'https://www.expedia.com/Ortisei-Hotels-Hotels-With-Free-Parking.0-0-d6035341-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
-        { id: 'ortisei-5', hub: 'Ortisei', hubLabel: '奧爾蒂塞伊 Ortisei (Day 7–9)', name: 'Alpstay - Smart Hotel Saslong', addr: 'Santa Cristina', ztl: 'Col Raiser 附近', parking: '好停車', rating: 'Google 4.3 (726) / Expedia 8.8', fit: '離 Day 8 省錢方案 Col Raiser 纜車極近', url: 'https://www.expedia.com/Ortisei-Hotels-Hotels-With-Free-Parking.0-0-d6035341-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' }
+        { id: 'ortisei-5', hub: 'Ortisei', hubLabel: '奧爾蒂塞伊 Ortisei (Day 7–9)', name: 'Alpstay - Smart Hotel Saslong', addr: 'Santa Cristina', ztl: 'Col Raiser 附近', parking: '好停車', rating: 'Google 4.3 (726) / Expedia 8.8', fit: '離 Day 8 省錢方案 Col Raiser 纜車極近', url: 'https://www.expedia.com/Ortisei-Hotels-Hotels-With-Free-Parking.0-0-d6035341-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
+
+        { id: 'como-1', hub: 'Como', hubLabel: '科莫 Como (Day 10)', name: 'Hilton Lake Como', addr: 'Via Borgo Vico 241, Como', ztl: 'ZTL 外', parking: '飯店停車便利', rating: 'Google 4.5 (3,046) / Expedia 9.2', fit: '4 星、近湖畔且免進古城 ZTL', url: 'https://www.expedia.com/Lake-Como-Hotels-Hotels-With-Free-Parking.0-0-d6024900-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
+        { id: 'como-2', hub: 'Como', hubLabel: '科莫 Como (Day 10)', name: 'Hotel Villa Flori', addr: 'Via Per Cernobbio 12, Como', ztl: 'ZTL 外', parking: '湖畔附停車', rating: 'Google 4.6 (1,058)', fit: '經典湖景精品飯店', url: 'https://www.expedia.com/Lake-Como-Hotels-Hotels-With-Free-Parking.0-0-d6024900-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
+        { id: 'como-3', hub: 'Como', hubLabel: '科莫 Como (Day 10)', name: 'B&B Hotel Como Camerlata', addr: 'Via Pasquale Paoli 21, Como', ztl: 'ZTL 外', parking: '好停車（近交流道）', rating: 'Google 4.2 (3,462) / Expedia 8.2', fit: '3 星、高 CP 值純自駕過夜點', url: 'https://www.expedia.com/Lake-Como-Hotels-Hotels-With-Free-Parking.0-0-d6024900-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
+        { id: 'como-4', hub: 'Como', hubLabel: '科莫 Como (Day 10)', name: 'Albergo Terminus', addr: 'Lungo Lario Trieste 14, Como', ztl: '臨古城邊緣，須登記車牌', parking: '鄰近車庫停車', rating: 'Google 4.4 (578) / Expedia 8.8', fit: '4 星、緊鄰湖畔步道與碼頭', url: 'https://www.expedia.co.uk/Lake-Como-Hotels-Hotel-With-Free-Parking.0-0-d6024900-thotelwithfreeparking.Travel-Guide-Filter-Hotels' }
       ];
 
       const BUDGET_ITEMS = [
@@ -736,7 +750,7 @@
 
       const CHECKLIST_DATA = [
         { id: 'ck-flight', title: '確認 2027 出發日與 TPE→NAP / MXP→TPE 機票', when: '出發前 8–10 個月' },
-        { id: 'ck-hotels', title: '預訂 5 大據點免 ZTL 飯店（含 Cortina 與 Ortisei）', when: '出發前 6–8 個月' },
+        { id: 'ck-hotels', title: '預訂 6 大據點免 ZTL 飯店（含 Cortina、Ortisei 與 Como）', when: '出發前 6–8 個月' },
         { id: 'ck-car', title: '預訂 NAP 取、MXP 還自排車與全險', when: '出發前 4–6 個月' },
         { id: 'ck-trecime', title: '搶訂三尖峰 auronzo.info 停車車牌預約', when: '2027 年 4 月底留意開放' },
         { id: 'ck-braies', title: '確認布拉伊斯湖 2027 管制日期與 prags.bz 套票', when: '2027 年 5–6 月' },
@@ -1128,12 +1142,13 @@
       // Render Hotels
       function renderHotels() {
         const hubs = [
-          { key: 'all', label: '全部 20 家' },
+          { key: 'all', label: '全部 24 家' },
           { key: 'Vasto', label: 'Vasto (Day 2)' },
           { key: 'Sirolo', label: 'Sirolo (Day 3)' },
           { key: 'Ravenna', label: 'Ravenna (Day 4)' },
           { key: 'Cortina', label: 'Cortina (Day 5–6)' },
-          { key: 'Ortisei', label: 'Ortisei (Day 7–9)' }
+          { key: 'Ortisei', label: 'Ortisei (Day 7–9)' },
+          { key: 'Como', label: 'Como (Day 10)' }
         ];
 
         const tabWrap = document.getElementById('hotelHubTabs');
@@ -1146,7 +1161,7 @@
         const coveredHubs = new Set(
           HOTELS_DATA.filter(h => state.selectedHotels[h.id]).map(h => h.hub)
         );
-        document.getElementById('hotelSelectionSummary').textContent = `已挑選 ${coveredHubs.size} / 5 個據點`;
+        document.getElementById('hotelSelectionSummary').textContent = `已挑選 ${coveredHubs.size} / 6 個據點`;
 
         const list = state.hotelHubFilter === 'all'
           ? HOTELS_DATA
