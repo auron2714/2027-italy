@@ -12,6 +12,16 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async rewrites() {
+    return {
+      beforeFiles: [
+        {
+          source: "/",
+          destination: "/2027-italy.html",
+        },
+      ],
+    };
+  },
 };
 
 export default nextConfig;
