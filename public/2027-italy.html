@@ -80,7 +80,7 @@
         <div class="flex items-center gap-2 shrink-0">
           <button id="quickBudgetBadge" type="button" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-alpine/10 text-alpine text-xs font-semibold hover:bg-alpine/20 transition">
             <i data-lucide="wallet" class="w-3.5 h-3.5"></i>
-            <span id="headerBudgetText">€272.50</span>
+            <span id="headerBudgetText">€264.50</span>
           </button>
           <button id="mobileMenuToggle" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-stone-100 text-ink hover:bg-stone-200 transition" aria-label="切換選單">
             <i data-lucide="menu" class="w-5 h-5"></i>
@@ -112,7 +112,7 @@
       <div class="max-w-3xl">
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur border border-white/20 text-xs sm:text-sm font-medium mb-4">
           <i data-lucide="calendar" class="w-4 h-4 text-amber-300"></i>
-          <span>2027 年 6 月底至 7 月中｜12 天定案路線</span>
+          <span>2027/7/8（四）– 7/19（一）｜阿聯酋航空預計航班</span>
         </div>
         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
           拿波里進、米蘭出<br />
@@ -126,7 +126,7 @@
         <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
           <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl p-3">
             <div class="text-[11px] text-stone-300">航班進出口</div>
-            <div class="text-sm sm:text-base font-bold mt-0.5">TPE→NAP / MXP</div>
+            <div class="text-sm sm:text-base font-bold mt-0.5">阿聯酋 TPE→NAP / MXP</div>
           </div>
           <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl p-3">
             <div class="text-[11px] text-stone-300">多洛米堤深度</div>
@@ -219,7 +219,7 @@
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div>
             <h2 class="text-xl font-bold text-ink">免 ZTL、好停車住宿候選清單</h2>
-            <p class="text-xs sm:text-sm text-stone-500 mt-1">針對 6 大過夜據點篩選共 24 家自駕友善飯店；點擊「加入候選」即可記錄您與旅伴的首選名單（自動儲存在本機瀏覽器）。</p>
+            <p class="text-xs sm:text-sm text-stone-500 mt-1">針對 6 大過夜據點篩選共 26 家自駕友善飯店（已預訂 7/14–7/17 Val Gardena &amp; 7/17 Como）；點擊「加入候選」即可記錄您與旅伴的首選名單（自動儲存在本機瀏覽器）。</p>
           </div>
           <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-alpine/10 text-alpine text-xs sm:text-sm font-semibold shrink-0">
             <i data-lucide="bookmark-check" class="w-4 h-4"></i>
@@ -390,22 +390,22 @@
       const ITINERARY_DATA = [
         {
           day: 1,
-          code: 'Day 1',
+          code: 'Day 1 (7/8 四)',
           region: 'flight',
           regionLabel: '航班移動',
-          title: '台北出發（跨夜飛往拿波里）',
-          route: 'TPE 台北桃園 → NAP 拿波里（轉機 1 次）',
-          drive: '長途飛行（約 17h25m–20h）',
+          title: '台北出發（預計搭乘阿聯酋 EK367＋EK2391）',
+          route: '7/8（四）23:50 TPE → 杜拜轉機 → 7/9（五）12:00 NAP',
+          drive: '長途飛行（18 小時 10 分）',
           overnight: '機上過夜',
           hiking: null,
           pinId: 'nap',
           photoFile: 'Mount_Vesuvius_in_Naples,_Italy,_Napoli1.jpg',
           photoCaption: '拿波里灣與維蘇威火山夕陽（抵達門戶）',
-          summary: '從台北桃園機場搭乘單次轉機航班前往南義拿波里，優先評估土耳其航空（經伊斯坦堡約 17h25m）、中華航空（經羅馬 FCO 約 18h10m）或阿聯酋航空（經杜拜約 20h）。',
+          summary: '預計搭乘阿聯酋航空經濟優惠票價：EK367（A380）23:50 自台北桃園起飛，經杜拜轉乘 EK2391（B737，由 flydubai 營運），預計 7/9 12:00 抵達拿波里（NAP）。2 人去程合計預計 TWD 26,628（來回總額 TWD 58,182／人均 TWD 29,091）。',
           ztlNote: '抵達拿波里機場 (NAP) 後直接取車北上，不進拿波里市區以避開複雜交通與 ZTL。',
           hotels: ['機上過夜'],
           details: [
-            '去程優先鎖定「轉機 1 次」且上午或中午抵達 NAP 的航班，方便當天取車後在天黑前抵達瓦斯托。',
+            'EK2391 為 flydubai 營運之共掛航班，於杜拜轉機時請確認航廈轉換與托運行李直掛。',
             '建議出發前辦妥國際駕照並確認租車公司異地還車（NAP 取、MXP 還）費用。'
           ],
           officialLinks: [
@@ -414,7 +414,7 @@
         },
         {
           day: 2,
-          code: 'Day 2',
+          code: 'Day 2 (7/9 五)',
           region: 'coast',
           regionLabel: '亞得里亞海東岸',
           title: '拿波里取車 → 瓦斯托懸崖古城與金色海灘',
@@ -429,7 +429,7 @@
           ztlNote: '避開山丘上的 Vasto 舊城 ZTL，直接入住海濱區 Vasto Marina 並選擇附設免費私人停車場的飯店，再步行或短程接駁上山逛古城。',
           hotels: ['Hotel Rio', 'Europa Hotel', 'Hotel Excelsior'],
           details: [
-            '第一天剛下長途飛機，刻意將車程控制在 3 小時內，不趕行程，溫和調整時差。',
+            '預計 7/9 12:00 抵達 NAP，預留 1–1.5 小時入境與取車，約 13:30 出發、16:30 前抵瓦斯托。',
             '古城區（Centro Storico）必訪：羅賽蒂廣場（Piazza Rossetti）、15 世紀 Castello Caldoresco 城堡、Palazzo d\'Avalos 宮殿與拿坡里花園；傍晚沿著懸崖邊的 Loggia Amblingh 步道俯瞰彎月形海灣，來杯夕陽 Aperitivo。',
             '海灘與海岸線亮點：Vasto Marina 擁有適合散步的寬闊金色沙灘與海鮮餐廳（多次獲藍旗海灘肯定）；若時間充裕，可順遊北側 Punta Aderci 自然保護區，欣賞原始海岸懸崖、清澈海水與經典特拉博基木造漁台。',
             '在地美食推薦：晚餐別錯過傳統陶鍋慢燉的「Brodetto alla Vastese」（瓦斯特海鮮燉鍋）。'
@@ -441,7 +441,7 @@
         },
         {
           day: 3,
-          code: 'Day 3',
+          code: 'Day 3 (7/10 六)',
           region: 'coast',
           regionLabel: '亞得里亞海東岸',
           title: '佩斯卡拉順遊 → 西羅洛與科內羅海岸',
@@ -468,7 +468,7 @@
         },
         {
           day: 4,
-          code: 'Day 4',
+          code: 'Day 4 (7/11 日)',
           region: 'culture',
           regionLabel: '世界遺產與水鄉',
           title: '拉溫納世界遺產馬賽克深度巡禮',
@@ -493,7 +493,7 @@
         },
         {
           day: 5,
-          code: 'Day 5',
+          code: 'Day 5 (7/12 一)',
           region: 'culture',
           regionLabel: '世界遺產與水鄉',
           title: '特雷維索運河午餐 → 挺進多洛米堤',
@@ -519,7 +519,7 @@
         },
         {
           day: 6,
-          code: 'Day 6',
+          code: 'Day 6 (7/13 二)',
           region: 'dolomites',
           regionLabel: '多洛米堤健行',
           title: '三尖峰經典大環線健行',
@@ -543,13 +543,13 @@
         },
         {
           day: 7,
-          code: 'Day 7',
+          code: 'Day 7 (7/14 三)',
           region: 'dolomites',
           regionLabel: '多洛米堤健行',
           title: '晨訪布拉伊斯湖 → 景觀山隘公路往奧爾蒂塞伊',
           route: 'Cortina → Lago di Braies → Passo Gardena → Ortisei',
           drive: '經 Passo Falzarego / Passo Gardena 景觀山隘',
-          overnight: 'Ortisei（第 3 晚）',
+          overnight: 'Selva di Val Gardena（7/14 第 3 晚｜已訂 B&B Ciauceia）',
           hiking: '環湖 3.5 km｜1–1.5 小時',
           pinId: 'braies',
           photoFile: 'Lake_Braies.jpg',
@@ -558,7 +558,7 @@
           secondaryPhotoCaption: '加爾代納埡口（Passo Gardena）絕美多洛米堤景觀山隘公路',
           summary: '清晨搶先抵達如鏡面般的翡翠高山湖泊布拉伊斯湖，輕鬆走完 3.5 公里環湖步道並拍下經典木船屋倒影；接著駕車翻越 Passo Falzarego 與 Passo Gardena 兩大經典山隘，傍晚進駐童話山城奧爾蒂塞伊。',
           ztlNote: '布拉伊斯湖 2026 管制期為 7/1–9/15（09:00–16:00），2027 春季公告確切日期。管制期須預約 prags.bz €44 套票（含 P4 停車＋€22 餐飲券）；若 09:00 前進場或非管制期，現場停車 P2 €10 / P3 €18 / P4 €30。',
-          hotels: ['Hotel COSMEA Dolomites', 'Classic Hotel am Stetteneck', 'Hotel Garni Snaltnerhof', 'Hotel Ansitz Jakoberhof', 'Alpstay - Smart Hotel Saslong'],
+          hotels: ['B&B Ciauceia（7/14–7/17 已預訂）', 'Hotel COSMEA Dolomites（備選）', 'Classic Hotel am Stetteneck（備選）'],
           details: [
             '湖畔木屋划船開放參考：08:00–18:00（6/20–9/6）。',
             '從 Cortina 開往 Ortisei 的山隘公路本身就是世界級景觀大道，沿途設有多處觀景停車灣可停留拍照。'
@@ -570,20 +570,20 @@
         },
         {
           day: 8,
-          code: 'Day 8',
+          code: 'Day 8 (7/15 四)',
           region: 'dolomites',
           regionLabel: '多洛米堤健行',
           title: '刀鋒山（Seceda）Col Raiser 省錢健行方案',
-          route: 'Ortisei → Santa Cristina (Col Raiser) ⇄ Seceda 稜線',
+          route: 'B&B Ciauceia 步行 15 分至 Col Raiser ⇄ Seceda 稜線',
           drive: '當地短程至 Santa Cristina（約 10 分鐘）',
-          overnight: 'Ortisei（第 4 晚）',
+          overnight: 'Selva di Val Gardena（7/15 第 4 晚｜已訂 B&B Ciauceia）',
           hiking: '10 km｜爬升 +550m｜4–4.5 小時',
           pinId: 'colraiser',
           photoFile: 'Odles_as_seen_from_Seceda.JPG',
           photoCaption: '刀鋒山（Seceda）鋸齒狀奧德勒山群（Odle）經典稜線',
-          summary: '充分利用單日 3–5 小時的健行實力！不搭昂貴的 Ortisei–Seceda 直達纜車（€74 且需搶預約時段），改停 Santa Cristina 搭 Col Raiser 纜車（€34 來回）走 10 公里牧場環線上刀鋒山稜線，視野更豐富且大幅省錢。',
-          ztlNote: 'Col Raiser 纜車站停車場 €1.5/小時、單日上限 €8，旺季車位熱門務必於 08:30 纜車開門前抵達。',
-          hotels: ['同 Day 7（續住 Ortisei）'],
+          summary: '充分利用單日 3–5 小時的健行實力！從已預訂的 B&B Ciauceia 步行約 15 分鐘直達 Col Raiser 纜車站（免付 €10/12h 停車費），搭纜車（€34 來回）走 10 公里牧場環線上刀鋒山稜線，視野更豐富且大幅省錢。',
+          ztlNote: '已訂 B&B Ciauceia 可直接步行 15 分鐘免停車；若開車備案，Parkplatz Col Raiser（Streda Raiser 61，217 車位）官方最新費率 €2/小時、12 小時 €10。',
+          hotels: ['B&B Ciauceia（7/14–7/17 已預訂）'],
           details: [
             'Col Raiser 纜車營運參考：5/22–11/1，08:30–17:00，2026 來回票價 €34。',
             '搭配隔天 Mont Sëuc 纜車 (€41)，兩天單買合計 €75/人，比購買 Gardena Card 3 日券 (€124) 每人現省 €49。'
@@ -595,13 +595,13 @@
         },
         {
           day: 9,
-          code: 'Day 9',
+          code: 'Day 9 (7/16 五)',
           region: 'dolomites',
           regionLabel: '多洛米堤健行',
           title: '休斯高原（Alpe di Siusi）大草原健行',
-          route: 'Ortisei 鎮上搭 Mont Sëuc 纜車 ⇄ 休斯高原',
+          route: '搭免費公車（Bus 350）至 Ortisei → Mont Sëuc 纜車 ⇄ 休斯高原',
           drive: '免開車（步行搭纜車）',
-          overnight: 'Ortisei（第 5 晚）',
+          overnight: 'Selva di Val Gardena（7/16 第 5 晚｜已訂 B&B Ciauceia）',
           hiking: '10–15 km｜爬升 +220m+｜2.5–4.5 小時',
           pinId: 'siusi',
           photoFile: 'Alpe_Di_Siusi_Dolomites_(80446477).jpeg',
@@ -609,8 +609,8 @@
           secondaryPhotoFile: 'Ortisei_(BZ)_2.jpg',
           secondaryPhotoCaption: '奧爾蒂塞伊（Ortisei）山谷小鎮與纜車站',
           summary: '行程最後一個完整健行日，直接從奧爾蒂塞伊鎮上搭乘 Mont Sëuc 纜車直上歐洲最大的高山草甸。在起伏柔緩的翠綠牧場、木造穀倉與薩索倫戈（Sassolungo）巨峰背景間漫步，完美收尾多洛米堤五晚旅程。',
-          ztlNote: '從 Ortisei 搭纜車上山可完全避開 Compatsch 09:00–17:00 的道路管制與停車預約規定；若住 Via Setil 的 Hotel COSMEA，下樓就能直接搭纜車。',
-          hotels: ['同 Day 7（續住 Ortisei）'],
+          ztlNote: '憑 B&B Ciauceia 免費公車券搭 Bus 350 至 Ortisei（免付旺季停車費），再搭 Mont Sëuc 纜車可完全避開 Compatsch 09:00–17:00 道路管制。',
+          hotels: ['B&B Ciauceia（7/14–7/17 已預訂）'],
           details: [
             'Ortisei–Mont Sëuc 纜車營運參考：6/6–10/16，08:30–18:00，2026 來回票價 €41。',
             '草原路線彈性極高，可依當日體力自由調整 2.5 至 4.5 小時環線，並在木屋餐廳享用地道南提洛料理。'
@@ -621,48 +621,49 @@
         },
         {
           day: 10,
-          code: 'Day 10',
+          code: 'Day 10 (7/17 六)',
           region: 'coast',
           regionLabel: '阿爾卑斯湖區',
-          title: '奧爾蒂塞伊 → 科莫湖畔入住',
-          route: 'Ortisei → Como 科莫（科莫湖）',
+          title: 'Val Gardena → 科莫湖（7/17 已訂 B&B Paradisett）',
+          route: 'Selva di Val Gardena → Como 科莫（科莫湖）',
           drive: '325.3 km｜高速約 3.5 小時',
-          overnight: 'Como（科莫湖）',
+          overnight: 'Como（7/17｜已預訂 B&B Paradisett）',
           hiking: null,
           pinId: 'como',
           photoFile: 'Como_and_its_lake.jpg',
           photoCaption: '科莫湖（Lago di Como）與阿爾卑斯山城湖畔風光',
           summary: '告別多洛米堤後驅車前往北義名勝科莫湖，不住米蘭機場周邊也不進米蘭市區。傍晚入住湖畔免 ZTL 飯店，在夕陽下沿湖散步享用晚餐，為旅程畫下優雅句點。',
-          ztlNote: '科莫古城牆內實施全天 24 小時 ZTL 管制（罰款 €83–€332）；建議直接入住 ZTL 外飯店，或停外圍車庫 Autosilo Valduce / Tavernola 轉乘。',
-          hotels: ['Hilton Lake Como', 'Hotel Villa Flori', 'B&B Hotel Como Camerlata', 'Albergo Terminus'],
+          ztlNote: '已預訂 B&B Paradisett（Via Tommaso Grossi 51，接待時間 11:00–22:00）；入住前務必與屋主確認抵達時間、附近免費車位保留方式及避開古城牆 ZTL 路線。',
+          hotels: ['B&B Paradisett（7/17 已預訂）', 'Hilton Lake Como（備選）', 'Hotel Villa Flori（備選）'],
           details: [
             '從 Ortisei 走高速公路前往科莫約 3.5 小時，避開米蘭市區 Area C / Area B 管制。',
             '科莫距離隔天 MXP 機場僅約 44 分鐘車程，兼顧風景與返國便利性。'
           ],
           officialLinks: [
+            { label: 'B&B Paradisett 官網', url: 'http://www.bnbparadisett.it/' },
             { label: '科莫 ZTL 與停車指南', url: 'https://tyremap.com/city/como/' },
             { label: '科莫湖區自駕停車攻略', url: 'https://lakecomoexplorer.com/driving-parking-around-lake-como/' }
           ]
         },
         {
           day: 11,
-          code: 'Day 11',
+          code: 'Day 11 (7/18 日)',
           region: 'flight',
           regionLabel: '航班與機場',
-          title: '科莫湖半日遊 → MXP 還車返台',
-          route: 'Como → MXP 還車 → TPE 台北桃園（22:00 起飛）',
-          drive: '49.4 km（約 44 分鐘）+ 直飛約 14 小時 40 分',
+          title: '科莫湖半日遊 → MXP 還車（預計 EK092＋EK386）',
+          route: '7/18（日）Como → MXP 22:15 起飛 → 杜拜 → 7/19（一）21:20 TPE',
+          drive: '49.4 km（約 44 分鐘）+ 飛行 17 小時 5 分',
           overnight: '機上過夜',
           hiking: null,
           pinId: 'mxp',
           photoFile: 'Como_and_its_lake.jpg',
-          photoCaption: '白天漫遊科莫湖畔，傍晚直達 MXP 機場搭 22:00 班機',
-          summary: '配合晚間 22:00 返台班機，白天可從容在科莫湖畔散步、喝咖啡、搭短程渡輪或纜車；預計 18:30–19:00 前開車約 44 分鐘直達 MXP 機場還車與退稅。',
+          photoCaption: '白天漫遊科莫湖畔，傍晚直達 MXP 機場搭 22:15 阿聯酋班機',
+          summary: '預計搭乘阿聯酋航空 EK092（A380）22:15 自米蘭 MXP 起飛，經杜拜轉乘 EK386（A350）於 7/19 21:20 返抵台北（2 人回程合計預計 TWD 31,554）。白天從容漫遊科莫湖，18:30–19:00 前抵 MXP 還車退稅。',
           ztlNote: '還車前請在機場外圍加滿油並保留收據；建議保留 3 小時以上辦理還車驗車、退稅與登機。',
           hotels: ['機上過夜'],
           details: [
             'Como 至 MXP 公路距離 49.4 km，順暢車況約 44 分鐘，建議最晚 17:45 前出發以避開尖峰車潮。',
-            '長榮航空台北－米蘭直飛免轉機，可安心休息直返台灣。'
+            '回程為經濟優惠票價，建議開票前再次確認免費選位、行李額度與退改規定。'
           ],
           officialLinks: [
             { label: 'TPE↔MXP 直飛航班參考', url: 'https://www.flightconnections.com/flights-from-tpe-to-mxp' }
@@ -670,11 +671,11 @@
         },
         {
           day: 12,
-          code: 'Day 12',
+          code: 'Day 12 (7/19 一)',
           region: 'flight',
           regionLabel: '航班與機場',
           title: '抵達台北桃園（TPE）',
-          route: '抵達台灣，12 天義大利自駕圓滿結束',
+          route: '7/19（一）21:20 抵達台北桃園（TPE），12 天義大利自駕圓滿結束',
           drive: '順利返家',
           overnight: '台北',
           hiking: null,
@@ -699,10 +700,10 @@
         { id: 'cortina', name: "科爾蒂納 (Cortina d'Ampezzo)", day: 'Day 5–6 宿', type: 'spine', coords: [46.5369, 12.1390], desc: '東多洛米堤門戶據點（連住 2 晚）。', photoFile: "Cortina_d'Ampezzo_-_view.jpg" },
         { id: 'trecime', name: '三尖峰 (Rifugio Auronzo)', day: 'Day 6 健行', type: 'hike', parent: 'cortina', coords: [46.6122, 12.2961], desc: '10 km 環線 / 3–4 小時；須線上預約停車 €40/車。', photoFile: 'Tre_cime_di_Lavaredo.jpg' },
         { id: 'braies', name: '布拉伊斯湖 (Lago di Braies)', day: 'Day 7 晨訪', type: 'hike', parent: 'cortina', coords: [46.6936, 12.0848], desc: '環湖 3.5 km / 1–1.5 小時；09:00 前到或預約 €44 套票。', photoFile: 'Lake_Braies.jpg' },
-        { id: 'ortisei', name: '奧爾蒂塞伊 (Ortisei)', day: 'Day 7–9 宿', type: 'spine', coords: [46.5751, 11.6684], desc: '西多洛米堤核心山城（連住 3 晚）。', photoFile: 'Ortisei_(BZ)_2.jpg' },
-        { id: 'colraiser', name: 'Col Raiser → 刀鋒山 (Seceda)', day: 'Day 8 健行', type: 'hike', parent: 'ortisei', coords: [46.5665, 11.7371], desc: '省錢健行方案：纜車 €34 + 停車上限 €8，健行 10 km / 4–4.5h。', photoFile: 'Odles_as_seen_from_Seceda.JPG' },
+        { id: 'ortisei', name: 'B&B Ciauceia（已預訂 7/14–7/17）', day: 'Day 7–9 宿', type: 'spine', coords: [46.5751, 11.6684], desc: '已預訂 Selva di Val Gardena（Str. Meisules 15，免費停車＋免費公車券），步行 15 分至 Col Raiser。', photoFile: 'Ortisei_(BZ)_2.jpg' },
+        { id: 'colraiser', name: 'Col Raiser → 刀鋒山 (Seceda)', day: 'Day 8 健行', type: 'hike', parent: 'ortisei', coords: [46.5665, 11.7371], desc: '省錢健行方案：由 Ciauceia 步行 15 分免停車；纜車 €34，健行 10 km / 4–4.5h。', photoFile: 'Odles_as_seen_from_Seceda.JPG' },
         { id: 'siusi', name: '休斯高原 (Alpe di Siusi)', day: 'Day 9 健行', type: 'hike', parent: 'ortisei', coords: [46.5414, 11.6448], desc: '從 Ortisei 搭 Mont Sëuc 纜車 (€41)，草原健行 10–15 km。', photoFile: 'Alpe_Di_Siusi_Dolomites_(80446477).jpeg' },
-        { id: 'como', name: '科莫 (Como／科莫湖)', day: 'Day 10 宿', type: 'spine', coords: [45.8081, 9.0852], desc: '免住機場飯店，享受阿爾卑斯湖畔夕陽與隔天半日遊。', photoFile: 'Como_and_its_lake.jpg' },
+        { id: 'como', name: '科莫 B&B Paradisett（已預訂）', day: '7/17 Day 10 宿', type: 'spine', coords: [45.8081, 9.0852], desc: '已預訂 7/17 入住（Via Tommaso Grossi 51），步行 10–12 分鐘到主教座堂與湖畔。', photoFile: 'Como_and_its_lake.jpg' },
         { id: 'mxp', name: '米蘭馬爾彭薩機場 (MXP)', day: 'Day 11 還車', type: 'spine', coords: [45.6306, 8.7281], desc: '由 Como 開車約 44 分鐘直達還車，搭 22:00 班機返台。', photoFile: 'Como_and_its_lake.jpg' }
       ];
 
@@ -726,12 +727,14 @@
         { id: 'cortina-4', hub: 'Cortina', hubLabel: '科爾蒂納 Cortina (Day 5–6)', name: 'Rosapetra SPA Resort', addr: 'Località Zuel di Sopra 1', ztl: '外圍無 ZTL', parking: '免費停車', rating: 'Google 4.6 (536)', fit: '度假型 SPA 飯店', url: 'https://in.trip.com/hotels/parking/city/it/cortina-d-ampezzo.html' },
         { id: 'cortina-5', hub: 'Cortina', hubLabel: '科爾蒂納 Cortina (Day 5–6)', name: 'Franceschi Park Hotel', addr: 'Via Cesare Battisti 86（距中心 350 m）', ztl: '鄰近中心好停車', parking: '免費停車', rating: 'Google 4.5 (359)', fit: '步行即可逛街用餐', url: 'https://en.skytravel.jp/hotels/cortinadampezzo/free-parking/' },
 
+        { id: 'ortisei-ciauceia', hub: 'Ortisei', hubLabel: 'Val Gardena (7/14–7/17 Day 7–9)', name: 'B&B Ciauceia（已預訂）', addr: 'Str. Meisules, 15, 39048 Selva di Val Gardena', ztl: 'ZTL 外（Selva 與 Santa Cristina 交界）', parking: '免費私人停車（含 EV 充電樁）', rating: 'Google 4.9 (37) / Booking 9.2 (174)', fit: '✅ 已預訂 7/14–7/17（3 晚）｜步行 15 分達 Col Raiser、附免費公車券', url: 'https://www.ciauceia.it/en/' },
         { id: 'ortisei-1', hub: 'Ortisei', hubLabel: '奧爾蒂塞伊 Ortisei (Day 7–9)', name: 'Hotel COSMEA Dolomites', addr: 'Via Setil 1', ztl: '鎮內易停車', parking: '免費停車', rating: 'Google 4.7 (353) / Expedia 10', fit: '與 Mont Sëuc 纜車同條街，下樓即搭', url: 'https://www.expedia.com/Ortisei-Hotels-Hotels-With-Free-Parking.0-0-d6035341-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
         { id: 'ortisei-2', hub: 'Ortisei', hubLabel: '奧爾蒂塞伊 Ortisei (Day 7–9)', name: 'Classic Hotel am Stetteneck', addr: 'Strada Rezia 14', ztl: '鎮中心邊緣', parking: '免費停車', rating: 'Google 4.5 (303) / Expedia 9.8', fit: '4 星、地點與設施兼具', url: 'https://www.expedia.com/Ortisei-Hotels-Hotels-With-Free-Parking.0-0-d6035341-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
         { id: 'ortisei-3', hub: 'Ortisei', hubLabel: '奧爾蒂塞伊 Ortisei (Day 7–9)', name: 'Hotel Garni Snaltnerhof', addr: 'Piazza San Antonio 142', ztl: '鎮中心', parking: '有停車位', rating: 'Google 4.6 (324) / Booking 9.0 (597)', fit: '位置絕佳、高 CP 值', url: 'https://www.booking.com/parking/city/it/ortisei.html' },
         { id: 'ortisei-4', hub: 'Ortisei', hubLabel: '奧爾蒂塞伊 Ortisei (Day 7–9)', name: 'Hotel Ansitz Jakoberhof', addr: 'Streda Sacun 107', ztl: '山坡區', parking: '免費停車', rating: 'Google 4.6 (352) / Expedia 9.2', fit: '4 星、直望刀鋒山群', url: 'https://www.expedia.com/Ortisei-Hotels-Hotels-With-Free-Parking.0-0-d6035341-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
         { id: 'ortisei-5', hub: 'Ortisei', hubLabel: '奧爾蒂塞伊 Ortisei (Day 7–9)', name: 'Alpstay - Smart Hotel Saslong', addr: 'Santa Cristina', ztl: 'Col Raiser 附近', parking: '好停車', rating: 'Google 4.3 (726) / Expedia 8.8', fit: '離 Day 8 省錢方案 Col Raiser 纜車極近', url: 'https://www.expedia.com/Ortisei-Hotels-Hotels-With-Free-Parking.0-0-d6035341-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
 
+        { id: 'como-paradisett', hub: 'Como', hubLabel: '科莫 Como (7/17 Day 10)', name: 'B&B Paradisett（已預訂）', addr: 'Via Tommaso Grossi, 51, 22100 Como', ztl: '舊城南側外緣，出發前確認路線', parking: '免費停車（屋主協助附近找車位）', rating: 'Google 4.7 (35) / Booking 9.5 (239)', fit: '✅ 已預訂 7/17｜寬敞附廚房設施，接待 11:00–22:00', url: 'https://www.booking.com/hotel/it/b-amp-b-paradisett-como.html' },
         { id: 'como-1', hub: 'Como', hubLabel: '科莫 Como (Day 10)', name: 'Hilton Lake Como', addr: 'Via Borgo Vico 241, Como', ztl: 'ZTL 外', parking: '飯店停車便利', rating: 'Google 4.5 (3,046) / Expedia 9.2', fit: '4 星、近湖畔且免進古城 ZTL', url: 'https://www.expedia.com/Lake-Como-Hotels-Hotels-With-Free-Parking.0-0-d6024900-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
         { id: 'como-2', hub: 'Como', hubLabel: '科莫 Como (Day 10)', name: 'Hotel Villa Flori', addr: 'Via Per Cernobbio 12, Como', ztl: 'ZTL 外', parking: '湖畔附停車', rating: 'Google 4.6 (1,058)', fit: '經典湖景精品飯店', url: 'https://www.expedia.com/Lake-Como-Hotels-Hotels-With-Free-Parking.0-0-d6024900-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
         { id: 'como-3', hub: 'Como', hubLabel: '科莫 Como (Day 10)', name: 'B&B Hotel Como Camerlata', addr: 'Via Pasquale Paoli 21, Como', ztl: 'ZTL 外', parking: '好停車（近交流道）', rating: 'Google 4.2 (3,462) / Expedia 8.2', fit: '3 星、高 CP 值純自駕過夜點', url: 'https://www.expedia.com/Lake-Como-Hotels-Hotels-With-Free-Parking.0-0-d6024900-tHotelswithFreeParking.Travel-Guide-Filter-Hotels' },
@@ -744,13 +747,13 @@
         { id: 'b-trecime', day: 'Day 6', name: '三尖峰 Rifugio Auronzo 停車預約', unit: 'per_car', price: 40.00, defaultChecked: true, note: '12 小時綁定車牌必預約（2027 約 4 月底開放）', url: 'https://auronzo.info/parcheggio-tre-cime-di-lavaredo/' },
         { id: 'b-braies', day: 'Day 7', name: '布拉伊斯湖 Day-Stay 套票（P4＋€22 餐飲券）', unit: 'per_car', price: 44.00, defaultChecked: true, note: '管制期（約 7/1–9/15）09:00–16:00 必預約；09:00 前到改付現場費', url: 'https://www.prags.bz/en' },
         { id: 'b-colraiser', day: 'Day 8', name: 'Col Raiser 纜車來回票（往刀鋒山）', unit: 'per_person', price: 34.00, defaultChecked: true, note: '省錢健行方案（營運 5/22–11/1，08:30–17:00）', url: 'https://tripwis.com/my-guide-to-hiking-seceda-dolomites/' },
-        { id: 'b-colraiser-park', day: 'Day 8', name: 'Col Raiser 停車場（單日上限）', unit: 'per_car', price: 8.00, defaultChecked: true, note: '€1.5/時、上限 €8/日，旺季需早到', url: 'https://massi.tw/dolomiti-seceda/' },
+        { id: 'b-colraiser-park', day: 'Day 8', name: 'Col Raiser 停車場（改由 Ciauceia 步行免停車）', unit: 'per_car', price: 10.00, defaultChecked: false, note: '住 B&B Ciauceia 步行 15 分鐘免停車；官方備案 €2/時、12h €10', url: 'https://www.dolomitisuperski.com/en/experiences/services/dolomites-a-z/Val-Gardena/Parcheggio-Col-Raiser' },
         { id: 'b-siusi', day: 'Day 9', name: 'Ortisei–Mont Sëuc 纜車來回票（休斯高原）', unit: 'per_person', price: 41.00, defaultChecked: true, note: '營運 6/6–10/16，08:30–18:00', url: 'https://www.val-gardena.com/en/summer/mobility/lifts-cable-cars/' }
       ];
 
       const CHECKLIST_DATA = [
-        { id: 'ck-flight', title: '確認 2027 出發日與 TPE→NAP / MXP→TPE 機票', when: '出發前 8–10 個月' },
-        { id: 'ck-hotels', title: '預訂 6 大據點免 ZTL 飯店（含 Cortina、Ortisei 與 Como）', when: '出發前 6–8 個月' },
+        { id: 'ck-flight', title: '正式開票：阿聯酋航空 7/8–7/19（預計 TWD 58,182 / 2 人）並確認杜拜轉機細節', when: '開票前確認' },
+        { id: 'ck-hotels', title: '補訂剩餘 4 據點住宿（7/9 Vasto、7/10 Sirolo、7/11 Ravenna、7/12–13 Cortina；已訂 Ciauceia & Paradisett）', when: '出發前 6–8 個月' },
         { id: 'ck-car', title: '預訂 NAP 取、MXP 還自排車與全險', when: '出發前 4–6 個月' },
         { id: 'ck-trecime', title: '搶訂三尖峰 auronzo.info 停車車牌預約', when: '2027 年 4 月底留意開放' },
         { id: 'ck-braies', title: '確認布拉伊斯湖 2027 管制日期與 prags.bz 套票', when: '2027 年 5–6 月' },
@@ -765,7 +768,7 @@
         people: 2,
         cars: 1,
         budgetChecked: Object.fromEntries(BUDGET_ITEMS.map(i => [i.id, i.defaultChecked])),
-        selectedHotels: {},
+        selectedHotels: { 'ortisei-ciauceia': true, 'como-paradisett': true },
         checklistDone: {},
         showSpine: true,
         showHike: true,
@@ -776,7 +779,7 @@
       function loadPersisted() {
         try {
           const savedHotels = localStorage.getItem('italy2027_selectedHotels');
-          if (savedHotels) state.selectedHotels = JSON.parse(savedHotels);
+          if (savedHotels) state.selectedHotels = Object.assign({ 'ortisei-ciauceia': true, 'como-paradisett': true }, JSON.parse(savedHotels));
           const savedChecklist = localStorage.getItem('italy2027_checklistDone');
           if (savedChecklist) state.checklistDone = JSON.parse(savedChecklist);
         } catch (e) {}
@@ -1142,7 +1145,7 @@
       // Render Hotels
       function renderHotels() {
         const hubs = [
-          { key: 'all', label: '全部 24 家' },
+          { key: 'all', label: '全部 26 家' },
           { key: 'Vasto', label: 'Vasto (Day 2)' },
           { key: 'Sirolo', label: 'Sirolo (Day 3)' },
           { key: 'Ravenna', label: 'Ravenna (Day 4)' },
